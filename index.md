@@ -1,5 +1,5 @@
 # Prayer Companion Privacy Policy
-Prayer Companion Privacy Policy
+
 Effective: December 11, 2026
 
 Private records. Prayer Companion does not require an account. It stores saved journal entries, prayer requests, names and phone numbers you enter or select, prayer history, reminder settings, and message preferences on your device. Saved prayer records are encrypted using Android’s protected key storage. The app does not sync these records to a developer server.
@@ -13,5 +13,3 @@ Sharing you control. If you use the phone’s contact picker, the app can use th
 Retention and deletion. Saved records stay on your device until you delete them or remove the app’s data. Deleting an entry in Prayer Companion does not remove files you exported, information saved to another service, or messages already sent. Those copies must be managed separately.
 
 Developer and privacy contact TeacherLee. For privacy questions, contact lee.williams.china@gmail.com.
-
-Nothing has been published or changed in your app. If you’d like me to set up the public page, tell me which email address you want listed for privacy questions. I’d use a dedicated app-support address rather than your school inbox.
